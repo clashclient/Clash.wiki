@@ -41,15 +41,15 @@ ClashX Meta 是一款基于开源项目 Mihomo（原 Clash Meta）内核开发�
 
 启动软件，点击状态栏中的小猫咪软件图标，打开【主菜单】 -> 【配置】 -> 【托管配置】 -> 【管理】，如下图所示。
 
-![alt](url)
+![ClashX Meta 配置文件管理](https://github.com/user-attachments/assets/3b2eeccf-ca7b-4f00-a1cb-e8bb2410386a)
 
 随后在弹出的托管的配置文件窗口中，点击添加按钮，如下图所示。
 
-![alt](url)
+![ClashX Meta 托管的配置文件](https://github.com/user-attachments/assets/e0203f16-61d0-4e4a-8b6a-dc8084011b56)
 
 在弹出的添加托管配置文件窗口中，在 Url 处输入Clash节点订阅地址，在 Config Name 处输入配置文件名称，点击确定按钮即可完成机场订阅的添加，如下图所示。
 
-![alt](url)
+![ClashX Meta 添加托管配置文件](https://github.com/user-attachments/assets/de99c950-3050-4d52-9561-6fbdae68b391)
 
 点击状态栏中的小猫咪软件图标，打开【主菜单】 ->【配置】，选择刚刚添加的配置文件，如下图所示。
 

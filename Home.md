@@ -1,6 +1,6 @@
-# Clash Meta / Mihomo 外壳怎么收窄
+# Clash Meta 客户端怎么选（按设备分流）
 
-「Clash」现在多半指 **Mihomo（Clash Meta）内核** 外面的壳。壳决定你怎么点；内核决定协议能不能握手。下面按设备收窄，避免一次装五个。
+「Clash」现在多半指 **Mihomo（Clash Meta）内核** 外面的图形客户端。客户端决定你怎么点；内核决定协议能不能握手。下面按设备分流，避免一次装五个。
 
 ## 维护中的组合
 
@@ -21,16 +21,16 @@ Win / Mac / Linux / Android 一套交互，适合嫌「每个平台长得都不�
 
 **轻量 / 其它口味** → [[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
 
-## 不建议再当主力的壳
+## 不建议再当主力的客户端
 
 [[Clash-for-Windows|Clash for Windows]]、[[Clash-Verge|Clash Verge]]、[[Clash-for-Android|Clash for Android]]、[[ClashX|ClashX]]  
-还能下备份，Wiki 页保留搬家说明。继续用它们遇到「节点更新了但客户端不认」，优先怀疑壳太旧，而不是机场骗你。
+还能下备份，Wiki 页保留搬家说明。继续用它们遇到「节点更新了但客户端不认」，优先怀疑客户端太旧，而不是机场骗你。
 
 ## 选型时我实际会问自己的三句话
 
 1. **我需要改规则吗？** 需要 → Verge Rev；不需要、只求开关 → 菜单栏或手机 CMA 就够。  
 2. **有几台设备？** 多于两台还想界面统一 → FlClash；设备少 → 各平台挑最稳的。  
-3. **订阅是 Clash YAML 还是分享链接 / SIP008？** 格式不对，换再多壳也是红字——先看机场后台导出类型，再打开对应客户端页里的「导入」小节。
+3. **订阅是 Clash YAML 还是分享链接 / SIP008？** 格式不对，换再多客户端也是红字——先看机场后台导出类型，再打开对应客户端页里的「导入」小节。
 
 ## 全部客户端说明页
 

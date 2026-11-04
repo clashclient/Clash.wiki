@@ -1,25 +1,43 @@
-# Clash Meta 客户端怎么挑
+# Meta / Mihomo 外壳怎么收窄
 
-都挂 Meta / Mihomo 的话，别一次装五个。按设备收窄就行。
+「Clash」现在多半指 **Mihomo（Clash Meta）内核** 外面的壳。壳决定你怎么点；内核决定协议能不能握手。下面按设备收窄，避免一次装五个。
 
-## 还在更新
+## 维护中的组合
 
-| 场景 | 客户端 |
-| --- | --- |
-| 桌面功能向 | [Clash Verge Rev](https://github.com/clashclient/Clash/wiki/Clash-Verge-Rev) |
-| 安卓 Meta | [Clash Meta for Android](https://github.com/clashclient/Clash/wiki/Clash-Meta-For-Android) |
-| 带 iOS | [Clash Mi](https://github.com/clashclient/Clash/wiki/Clash-Mi) |
-| UI 想统一 | [FlClash](https://github.com/clashclient/Clash/wiki/FlClash) |
-| Mac 菜单栏 | [ClashX Meta](https://github.com/clashclient/Clash/wiki/ClashX-Meta) |
-| 其它壳 | [Bettbox](https://github.com/clashclient/Clash/wiki/Bettbox) · [Clash Nyanpasu](https://github.com/clashclient/Clash/wiki/Clash-Nyanpasu) · [Karing](https://github.com/clashclient/Clash/wiki/Karing) · [Sparkle](https://github.com/clashclient/Clash/wiki/Sparkle) |
+**桌面功能向** → [[Clash-Verge-Rev|Clash Verge Rev]]  
+配置文件、订阅、覆写、日志都在一个窗口里，适合愿意自己改一点规则的人。
 
-## 退休备份
+**跨端 UI 向** → [[FlClash|FlClash]]  
+Win / Mac / Linux / Android 一套交互，适合嫌「每个平台长得都不一样」的人。
 
-[Clash Verge](https://github.com/clashclient/Clash/wiki/Clash-Verge) · [Clash for Windows](https://github.com/clashclient/Clash/wiki/Clash-for-Windows) · [Clash for Android](https://github.com/clashclient/Clash/wiki/Clash-for-Android) · [ClashX](https://github.com/clashclient/Clash/wiki/ClashX)
+**安卓 Meta 向** → [[Clash-Meta-For-Android|Clash Meta for Android]]  
+就想稳，别花时间挑皮。
 
-一句话：桌面 Clash Verge Rev，手机 Clash Meta for Android，够用了。
+**菜单栏向（仅 Mac）** → [[ClashX-Meta|ClashX Meta]]  
+轻，但深度设置不如 Verge Rev。
 
-### 几个常见机场入口
+**带 iOS** → [[Clash-Mi|Clash Mi]] · [[Karing|Karing]]  
+预期管理一下：iOS 能力和桌面不是一个量级。
+
+**轻量 / 其它口味** → [[Bettbox|Bettbox]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]] · [[V2rayU|V2rayU]]
+
+## 不建议再当主力的壳
+
+[[Clash-for-Windows|Clash for Windows]]、[[Clash-Verge|Clash Verge]]、[[Clash-for-Android|Clash for Android]]、[[ClashX|ClashX]]  
+还能下备份，Wiki 页保留搬家说明。继续用它们遇到「节点更新了但客户端不认」，优先怀疑壳太旧，而不是机场骗你。
+
+## 选型时我实际会问自己的三句话
+
+1. **我需要改规则吗？** 需要 → Verge Rev；不需要、只求开关 → 菜单栏或手机 CMA 就够。  
+2. **有几台设备？** 多于两台还想界面统一 → FlClash；设备少 → 各平台挑最稳的。  
+3. **订阅是 Clash YAML 还是分享链接 / SIP008？** 格式不对，换再多壳也是红字——先看机场后台导出类型，再打开对应客户端页里的「导入」小节。
+
+## 全部客户端说明页
+
+[[Bettbox|Bettbox]] · [[Clash-Meta-For-Android|Clash Meta for Android]] · [[Clash-Mi|Clash Mi]] · [[Clash-Nyanpasu|Clash Nyanpasu]] · [[Clash-Verge-Rev|Clash Verge Rev]] · [[Clash-Verge|Clash Verge]] · [[Clash-for-Android|Clash for Android]] · [[Clash-for-Windows|Clash for Windows]] · [[ClashX-Meta|ClashX Meta]] · [[ClashX|ClashX]] · [[FlClash|FlClash]] · [[Karing|Karing]] · [[Sparkle|Sparkle]] · [[Surfboard|Surfboard]] · [[V2rayU|V2rayU]] · [[v2rayN|v2rayN]] · [[v2rayNG|v2rayNG]]
+
+## 几个常见机场入口
+
 **扬帆云**  
 年付低至10元/月。IPLC专线机场，晚高峰不限速，解锁全球流媒体及AI工具。  
 [去看看](https://clashclient-github.affout.com/yangfanyun/)

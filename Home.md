@@ -1,4 +1,4 @@
-# Meta / Mihomo 外壳怎么收窄
+# Clash Meta / Mihomo 外壳怎么收窄
 
 「Clash」现在多半指 **Mihomo（Clash Meta）内核** 外面的壳。壳决定你怎么点；内核决定协议能不能握手。下面按设备收窄，避免一次装五个。
 
@@ -10,7 +10,7 @@
 **跨端 UI 向** → [[FlClash|FlClash]]  
 Win / Mac / Linux / Android 一套交互，适合嫌「每个平台长得都不一样」的人。
 
-**安卓 Meta 向** → [[Clash-Meta-For-Android|Clash Meta for Android]]  
+**安卓 Clash Meta 向** → [[Clash-Meta-For-Android|Clash Meta for Android]]  
 就想稳，别花时间挑皮。
 
 **菜单栏向（仅 Mac）** → [[ClashX-Meta|ClashX Meta]]  
